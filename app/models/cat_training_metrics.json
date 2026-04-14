@@ -1,0 +1,94 @@
+{
+  "dataset_path": "/Users/user/Desktop/fefu/курсач классификация/classificator-model/cat-model-classificator/app/data/cat_training_dataset.csv",
+  "train_size": 60,
+  "test_size": 15,
+  "accuracy": 0.8,
+  "classes_count": 15,
+  "classification_report": {
+    "АБИССИНСКАЯ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "АМЕРИКАНСКАЯ КОРОТКОШЕРСТНАЯ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "АМЕРИКАНСКИЙ БОБТЕЙЛ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "АМЕРИКАНСКИЙ КЕРЛ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "БАЛИЙСКАЯ": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.5,
+      "support": 1.0
+    },
+    "БЕНГАЛЬСКАЯ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "БИРМАН": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "БОМБЕЙ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "БРИТАНСКАЯ КОРОТКОШЕРСТНАЯ": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "ЛАПЕРМ": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "ЛИКОЙ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "ЭКЗОТИЧЕСКАЯ": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "accuracy": 0.8,
+    "macro avg": {
+      "precision": 0.7777777777777777,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.75,
+      "support": 15.0
+    },
+    "weighted avg": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 15.0
+    }
+  }
+}
